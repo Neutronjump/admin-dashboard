@@ -1,13 +1,43 @@
+/* Temp Test Styling */
+body > * {
+    border: 1px solid red;
+}
+/* Fonts and Variables */
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('/fonts/Roboto-VariableFont_wdth,wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-stretch: 75% 100%;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('/fonts/Roboto-Italic-VariableFont_wdth,wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-stretch: 75% 100%;
+    font-style: italic;
+    font-display: swap;
+}
+
+:root {
+    font-family: "Roboto", system-ui, -apple-system, sans-serif;
+}
+
+button, input {
+    font-family: inherit;
+}
+
+
+/* Reset */
 h1, h2, p, body {
     margin: 0px;
     padding: 0px;
 }
 
-body > * {
-    border: 1px solid red;
-}
-
-/* Categorized Grid and Flexbox Alignment */
+/* Categorized Styling*/
 .grid-container {
     display: grid;
 }
