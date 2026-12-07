@@ -1,0 +1,71 @@
+h1, h2, p, body {
+    margin: 0px;
+    padding: 0px;
+}
+
+body > * {
+    border: 1px solid red;
+}
+
+/* Categorized Grid and Flexbox Alignment */
+.grid-container {
+    display: grid;
+}
+
+.flex-container {
+    display: flex;
+}
+
+body {
+    grid-template: 1fr 6fr / 1fr 4fr;
+}
+
+/* Aside */
+
+aside {
+    grid-area: 1 / 1 / 3 / 2;
+
+    flex-flow: column nowrap;
+    gap: 5vh;
+}
+
+aside nav {
+    flex-flow: column nowrap;
+}
+
+/* Header */
+
+header {
+    grid-area: 1 / 2 / 2 / 3;
+
+    grid-template-rows: repeat(2, 1fr);
+}
+
+.header-top-row, .header-bottom-row{
+    grid-template-columns: 2fr 1fr; 
+    align-items: start;
+}
+
+.welcome-message {
+    flex-flow: column nowrap;
+}
+
+/* Main */
+
+main {
+    grid-area: 2 / 2 / 3 / 3;
+
+    grid-template: repeat(2, 1fr) / 3fr 1fr;
+}
+
+.projects {
+    grid-area: 1 / 1 / 3 / 2;
+}
+
+.announcements {
+    grid-area: 1 / 2 / 2 / 3;
+}
+
+.trending {
+    grid-area: 2 / 2 / 3 / 3;
+}
