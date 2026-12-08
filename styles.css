@@ -1,3 +1,14 @@
+/* Reset */
+h1, h2, p, body {
+    margin: 0px;
+    padding: 0px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
 /* Temp Test Styling */
 body > * {
     border: 1px solid red;
@@ -24,18 +35,47 @@ body > * {
 
 :root {
     font-family: "Roboto", system-ui, -apple-system, sans-serif;
+    --contrast-background: rgb(100, 175, 0);
+    --font-color-white: rgb(240, 240, 240);
+    --font-color-black: rgb(15, 15, 15);
+    --font-color-gray: rgb(140, 140, 140);
 }
 
 button, input {
     font-family: inherit;
+    color: inherit;
+    font-weight: inherit;
 }
 
+/* Color Styling Classes*/
+    .contrast-background {
+        background-color: var(--contrast-background)
+    }
 
-/* Reset */
-h1, h2, p, body {
-    margin: 0px;
-    padding: 0px;
-}
+    .white-font {
+        color: var(--font-color-white);
+        font-weight: 300;
+    }
+
+    .white-bold-font {
+        color: var(--font-color-white);
+        font-weight: bold;
+    }
+
+    .black-font {
+        color: var(--font-color-black);
+        font-weight: 300;
+    }
+    
+    .black-bold-font {
+        color: var(--font-color-black);
+        font-weight: bold;
+    }
+
+    .gray-font {
+        color: var(--font-color-gray);
+        font-weight: 300;
+    }
 
 /* Categorized Styling*/
 .grid-container {
@@ -57,6 +97,7 @@ aside {
 
     flex-flow: column nowrap;
     gap: 5vh;
+
 }
 
 aside nav {
