@@ -35,10 +35,13 @@ body > * {
 
 :root {
     font-family: "Roboto", system-ui, -apple-system, sans-serif;
+    --darker-background: rgb(235, 235, 235);
+    --white-background: rgb(255, 255, 255);
     --contrast-background: rgb(100, 175, 0);
     --font-color-white: rgb(240, 240, 240);
     --font-color-black: rgb(15, 15, 15);
     --font-color-gray: rgb(140, 140, 140);
+    --card-contrast-color: rgb(0, 150, 210);
 }
 
 button, input {
@@ -48,8 +51,16 @@ button, input {
 }
 
 /* Color Styling Classes*/
+    .darker-background {
+        background-color: var(--darker-background);
+    }
+
+    .white-background {
+        background-color: var(--white-background);
+    }
+
     .contrast-background {
-        background-color: var(--contrast-background)
+        background-color: var(--contrast-background);
     }
 
     .white-font {
