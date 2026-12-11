@@ -101,6 +101,10 @@ body {
     grid-template: 1fr 6fr / 1fr 4fr;
 }
 
+.profile-picture {
+    border-radius: 25%;
+}
+
 /* Aside */
 
 aside {
@@ -137,7 +141,39 @@ header {
 main {
     grid-area: 2 / 2 / 3 / 3;
 
-    grid-template: repeat(2, 1fr) / 3fr 1fr;
+    grid-template: repeat(2, minmax(0, 1fr)) / 3fr 1fr;
+    gap: 1em;
+    padding: 1em;
+}
+
+main h1 {
+    font-size: 1.5rem;
+    padding-bottom: 0.7rem
+}
+
+.cards {
+    grid-template: repeat(3, 1fr) / repeat(2, 1fr);
+    gap: 1em;
+}
+
+.card h2 {
+    font-size: 1.2rem;
+}
+
+.card {
+    grid-template-rows: 0.1fr 3fr 32px;
+    border-left: solid rgb(0, 100, 0) 8px;
+}
+
+.card-icons {
+    justify-self: right;
+}
+
+.card, .announcement-list, .trending-list {
+    border-radius: 8px;
+    box-shadow: rgb(200, 200, 200) 2px 2px 4px;
+    padding: 2rem;
+    justify-items: left;
 }
 
 .projects {
@@ -146,8 +182,56 @@ main {
 
 .announcements {
     grid-area: 1 / 2 / 2 / 3;
+    flex-flow: column nowrap;
+}
+
+.announcements h1, .trending h1{
+    flex: 0;
+}
+
+.announcements div, .trending-list {
+    flex:1
+}
+
+.announcements h2 {
+    font-size: 1rem;
+}
+
+.announcements p {
+    font-size: 0.9rem;
+    line-clamp: 3;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.announcement-list {
+    flex-flow: column nowrap;
+    justify-content: space-around;
+}
+
+.separator {
+    border: 0.5px solid rgb(200, 200, 200)
+}
+
+.announcement-list article:nth-child(2) {
+    border-top: solid rgb(150, 150, 150) 1px;
+    border-bottom: solid rgb(150, 150, 150) 1px;
 }
 
 .trending {
     grid-area: 2 / 2 / 3 / 3;
+    flex-flow: column nowrap;
 }
+
+.trending-item {
+    gap: 8px;
+}
+
+.trending-item .profile-picture img{
+    width: 64px;
+    height: 64px;
+}
+
