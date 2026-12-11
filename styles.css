@@ -110,6 +110,12 @@ body {
     height: 1.5rem;
 }
 
+.profile-picture img {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+}
+
 /* Aside */
 
 aside {
@@ -156,6 +162,11 @@ header {
 
 .welcome-message {
     flex-flow: column nowrap;
+}
+
+.header-bottom-row .profile-picture img {
+    width: 5rem;
+    height: 5rem;
 }
 
 /* Main */
@@ -250,9 +261,4 @@ main h1 {
 
 .trending-item {
     gap: 8px;
-}
-
-.trending-item .profile-picture img{
-    width: 64px;
-    height: 64px;
 }
