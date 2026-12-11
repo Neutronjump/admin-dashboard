@@ -143,6 +143,15 @@ aside .icon {
     gap: 1rem;
 }
 
+.nav-link {
+    transition: 0.5s;
+}
+
+.nav-link:hover {
+    transform: scale(110%);
+    transition: 0.5s;
+}
+
 /* Header */
 
 header {
@@ -169,6 +178,13 @@ header {
 label {
     width: 24px;
     height: 24px;
+    transition: 0.5s;
+}
+
+label:hover {
+    transition: 0.5s;
+    transform: scale(110%);
+    cursor: pointer;
 }
 
 input[type="search"] {
@@ -221,7 +237,26 @@ input[type="search"] {
     font-size: 1rem;
     padding: 12px 24px;
     border: none;
+    transition: 0.5s;
 }
+
+.edit-buttons button:hover {
+    transition: 0.3s;
+    background-color: rgb(0, 100, 0);
+    transform: scale(105%);
+    cursor: pointer;
+}
+
+.mini-profile .icon {
+    transition: 0.5s;
+}
+
+.mini-profile .icon:hover {
+    transition: 0.5s;
+    transform: rotate(15deg);
+    cursor: pointer;
+}
+
 
 /* Main */
 
@@ -254,6 +289,17 @@ main h1 {
 
 .card-icons {
     justify-self: right;
+    gap: 1rem;
+}
+
+.card-icons .icon {
+    transition: 0.5s;
+}
+
+.card-icons .icon:hover {
+    transform: scale(115%);
+    transition: 0.5s;
+    cursor: pointer;
 }
 
 .card, .announcement-list, .trending-list {
