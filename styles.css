@@ -105,6 +105,11 @@ body {
     border-radius: 25%;
 }
 
+.icon {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
 /* Aside */
 
 aside {
@@ -112,11 +117,28 @@ aside {
 
     flex-flow: column nowrap;
     gap: 5vh;
+    padding: 1rem;
 
 }
 
 aside nav {
     flex-flow: column nowrap;
+    gap: 0.5rem
+}
+
+aside .icon {
+    filter: invert()
+}
+
+.dashboard-logo .icon {
+    width: 64px;
+    height: 64px;
+}
+
+.nav-link, .dashboard-logo{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
 }
 
 /* Header */
@@ -234,4 +256,3 @@ main h1 {
     width: 64px;
     height: 64px;
 }
-
